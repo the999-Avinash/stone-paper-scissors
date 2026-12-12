@@ -66,3 +66,6 @@ img {
   padding: 1rem;
   border-radius: 1rem;
 }
+.choice { border: 0; background: transparent; }
+.choice:focus-visible { outline: 3px solid #2563eb; outline-offset: 5px; }
+@media(max-width:600px){ .choices {gap: 1rem; margin-top: 2rem;} .choice {width: 26vw;height:26vw;} img {width:24vw;height:24vw;} .score-board {gap:2rem;} #msg {display:block;font-size:1.15rem;margin:1rem;} }
