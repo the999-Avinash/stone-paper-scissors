@@ -23,7 +23,11 @@ git clone https://github.com/the999-Avinash/stone-paper-scissors.git
 cd stone-paper-scissors
 ```
 
-Inspect the source files for the application entry point. Runtime behavior and platform-specific setup have not been independently verified.
+Open `index.html` in a modern browser to play. No package installation is required.
+
+## Automated tests
+
+Run `node --test tests/*.test.cjs` using Node.js 22. Tests cover all nine round combinations, invalid moves and simulated score/message updates. GitHub Actions executes the suite on pushes and pull requests. Browser rendering is not covered.
 
 ## Author
 
